@@ -1,0 +1,69 @@
+# Конфигурация ChaosAntiCheat
+# Все сообщения и настройки на русском языке
+
+alerts:
+  enabled: true
+  prefix: "&8[&cChaosAC&8] &7"
+  format: "&e%player% &7подозревается в &c%check% &8(&fVL: %vl%&8) &7[%details%]"
+
+freecam:
+  enabled: true
+  # Игроки с OP полностью игнорируются этой проверкой
+  ignore-op: true
+  kick-message: "&cУдалите запретный мод FreeCam"
+  # Проверять взаимодействие с блоками/сундуками сквозь стены
+  check-through-walls: true
+  # Сколько подозрительных действий подряд нужно для кика (чтобы не кикать за лаги)
+  max-violations: 3
+  # Запрещённые каналы/сигнатуры модов FreeCam
+  blocked-signatures:
+    - "freecam"
+    - "tweaker"
+    - "camera"
+    - "meteor"
+    - "wurst"
+    - "aristois"
+    - "bleachhack"
+    - "impact"
+    - "inertia"
+    - "rusherhack"
+    - "future"
+    - "lambda"
+
+xray:
+  enabled: true
+  # Даже игроки с OP будут кикнуты за X-Ray мод!
+  ignore-op: false
+  kick-message: "&cУдалите запретный мод X-Ray"
+  # Запрещённые каналы/сигнатуры X-Ray модов
+  blocked-signatures:
+    - "xray"
+    - "advancedxray"
+    - "fullbright"
+    - "cavefinder"
+    - "orefinder"
+    - "baritone"
+    - "seedcracker"
+  # Поведенческий анализ добычи ценных руд в темноте без прямого обзора
+  behavior-check:
+    enabled: true
+    # Максимальное количество скрытых ценных руд за 10 минут до кика
+    max-suspicious-ores: 14
+    # Высота Y ниже которой активируется проверка (алмазы, незерит и т.д.)
+    max-y-level: 20
+
+killaura:
+  enabled: true
+  # Игнорировать игроков с OP при проверке KillAura (false = проверять всех)
+  ignore-op: false
+  # Длительность бана в днях при обнаружении наводки на бота
+  ban-days: 3
+  ban-reason: "&cИспользование читов (KillAura) — Автобан на 3 дня"
+  # Сколько ударов по скрытому боту нужно для автобана
+  hits-to-ban: 3
+  # Время жизни бота после удара игрока (в тиках, 20 тиков = 1 секунда)
+  bot-duration-ticks: 50
+
+# Подсказка по защите от X-Ray ресурс-паков (Anti-Xray ядра Paper)
+anti-xray-resourcepack:
+  warn-if-disabled: true
