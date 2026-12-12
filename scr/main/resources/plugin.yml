@@ -1,0 +1,17 @@
+name: ChaosAntiCheat
+version: 1.0.0
+main: gg.chaossmp.anticheat.ChaosAntiCheatPlugin
+api-version: '1.21'
+authors: [Infernus]
+description: Модульный античит сервера Chaos SMP (FreeCam, X-Ray, KillAura Bot)
+
+commands:
+  cac:
+    description: Управление античитом ChaosAntiCheat
+    usage: /cac <alerts|status|reload|clearvl>
+    permission: chaosanticheat.admin
+
+permissions:
+  chaosanticheat.admin:
+    description: Доступ к командам и оповещениям античита
+    default: op
